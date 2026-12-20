@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#123f5c"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36c5f0"/><stop offset="1" stop-color="#2ee6a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.06">
+    <path d="M0 80H1200M0 160H1200M0 240H1200"/><path d="M200 0V320M400 0V320M600 0V320M800 0V320M1000 0V320"/>
+  </g>
+  <text x="64" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="4" fill="#36c5f0">END-TO-END MLOPS PROJECT</text>
+  <text x="64" y="166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Customer Churn MLOps</text>
+  <rect x="64" y="188" width="140" height="5" rx="2.5" fill="url(#acc)"/>
+  <text x="64" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#c9d6e3">Data versioning → experiment tracking → model registry → REST API → CI</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e8f1f8">
+    <g transform="translate(64,256)">
+      <rect width="66" height="30" rx="15" fill="#ffffff" fill-opacity="0.1" stroke="#36c5f0" stroke-opacity="0.5"/><text x="33" y="20" text-anchor="middle">DVC</text>
+      <rect x="76" width="86" height="30" rx="15" fill="#ffffff" fill-opacity="0.1" stroke="#36c5f0" stroke-opacity="0.5"/><text x="119" y="20" text-anchor="middle">MLflow</text>
+      <rect x="172" width="118" height="30" rx="15" fill="#ffffff" fill-opacity="0.1" stroke="#36c5f0" stroke-opacity="0.5"/><text x="231" y="20" text-anchor="middle">scikit-learn</text>
+      <rect x="300" width="94" height="30" rx="15" fill="#ffffff" fill-opacity="0.1" stroke="#36c5f0" stroke-opacity="0.5"/><text x="347" y="20" text-anchor="middle">FastAPI</text>
+      <rect x="404" width="150" height="30" rx="15" fill="#ffffff" fill-opacity="0.1" stroke="#36c5f0" stroke-opacity="0.5"/><text x="479" y="20" text-anchor="middle">GitHub Actions</text>
+      <rect x="564" width="80" height="30" rx="15" fill="#ffffff" fill-opacity="0.1" stroke="#36c5f0" stroke-opacity="0.5"/><text x="604" y="20" text-anchor="middle">pytest</text>
+    </g>
+  </g>
+  <!-- pipeline glyph -->
+  <g transform="translate(860,70)" fill="none" stroke-width="3">
+    <circle cx="40" cy="40" r="26" stroke="#36c5f0"/><circle cx="150" cy="40" r="26" stroke="#36c5f0"/><circle cx="260" cy="40" r="26" stroke="#36c5f0"/>
+    <circle cx="95" cy="140" r="26" stroke="#2ee6a6"/><circle cx="205" cy="140" r="26" stroke="#36c5f0"/>
+    <path d="M66 40H124M176 40H234M248 63L217 117M179 140H121" stroke="#ffffff" stroke-opacity="0.45"/>
+    <g fill="#ffffff" stroke="none" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+      <text x="40" y="44">DATA</text><text x="150" y="44">TRAIN</text><text x="260" y="44">TRACK</text><text x="205" y="144">REG</text><text x="95" y="144">SERVE</text>
+    </g>
+  </g>
+</svg>
