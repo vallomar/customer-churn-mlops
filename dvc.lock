@@ -1,0 +1,14 @@
+schema: '2.0'
+stages:
+  prepare:
+    cmd: python src/prepare_data.py
+    deps:
+    - path: src/prepare_data.py
+      hash: md5
+      md5: 0d9d88236cf6ab4bb30a55ed66c21754
+      size: 1300
+    outs:
+    - path: data/raw/churn.csv
+      hash: md5
+      md5: 266f4c81c1bd0047aa1270b69d8c4399
+      size: 31957
